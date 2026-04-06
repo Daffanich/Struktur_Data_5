@@ -1,0 +1,79 @@
+1. Anggap kamu dosen Struktur Data.
+   Saya ingin membuat program simulasi antrian (Queue) berbasis array dengan fitur:
+
+* Ambil antrian (input nama, nomor otomatis)
+* Tampilkan antrian
+* Panggil antrian (FIFO)
+* Menggunakan GUI
+* Dibuat dalam Python dan Java
+
+Tolong buatkan roadmap pengerjaan dari awal sampai selesai, dan jelaskan kenapa langkah-langkahnya seperti itu.
+
+2. Sekarang saya mau mulai dari dasar dulu.
+   Bantu jelaskan:
+
+* Apa itu Queue (FIFO)
+* Cara kerja Queue dengan array
+* Fungsi front dan rear
+
+Gunakan penjelasan yang mudah dipahami.
+
+
+3. Saya mau mulai implementasi di Python dulu (tanpa GUI).
+   Bantu saya membuat class QueueArray dengan:
+
+* enqueue
+* dequeue
+* display
+
+Jelaskan singkat tiap bagian kode.
+
+
+4. Ini kode saya (nanti saya kirim).
+   Tolong cek dan koreksi kalau ada yang salah atau bisa diperbaiki.
+
+
+5. Setelah logic jalan, saya mau lanjut ke GUI.
+   Menurut kamu:
+
+* GUI Python sebaiknya pakai apa?
+* Kenapa pilih itu?
+
+Lalu bantu saya implementasi GUI sederhana (input nama, tombol, tampilan antrian).
+
+
+6. Saya mau tambah fitur suara di Python.
+   Bantu saya:
+
+* Cara pakai pyttsx3
+* Buatkan juga file terpisah untuk testing suara
+* Jelaskan kalau suara tidak keluar biasanya kenapa
+
+
+7. Kalau nanti ada error, saya akan kirim ke kamu.
+   Tolong bantu analisis:
+
+* Penyebab error
+* Cara memperbaikinya
+* Apakah error dari kode atau dari environment
+
+
+8. Setelah Python selesai, saya mau buat versi Java.
+   Bantu saya:
+
+* Implementasi Queue dengan array di Java
+* GUI pakai Swing
+* Fitur yang sama seperti Python
+
+
+9. Untuk fitur suara di Java, menurut kamu cara paling sederhana apa?
+   Tolong bantu implementasikan (misalnya pakai PowerShell TTS), dan jelaskan jika ada keterbatasannya.
+
+
+10. Terakhir, bantu saya evaluasi:
+
+Apa kekurangan program ini?
+Bagaimana cara mengembangkannya (misalnya circular queue atau multi loket)?
+
+Tolong jelaskan secara bertahap dan jangan langsung lompat ke hasil akhir.
+Kalau saya salah, bantu koreksi dengan penjelasan yang jelas tapi santai.
